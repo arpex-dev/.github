@@ -3,9 +3,9 @@
 **The Embeddable Edge-to-Cloud Agentic Resource Planning & Execution (`ARPX`) Engine for Autonomous Companies.**
 
 [![npm @arpex.dev/sdk](https://img.shields.io/npm/v/@arpex.dev/sdk?label=%40arpex.dev%2Fsdk&color=0A0A0A)](https://www.npmjs.com/package/@arpex.dev/sdk)
-[![npm @arpex.dev/cli](https://img.shields.io/npm/v/@arpex.dev/cli?label=%40arpex.dev%2Fcli&color=0A0A0A)](https://www.npmjs.com/package/@arpex.dev/cli)
-[![npm @arpex.dev/core](https://img.shields.io/npm/v/@arpex.dev/core?label=%40arpex.dev%2Fcore&color=0A0A0A)](https://www.npmjs.com/package/@arpex.dev/core)
-[![npm create-arpex](https://img.shields.io/npm/v/create-arpex?label=create-arpex&color=0A0A0A)](https://www.npmjs.com/package/create-arpex)
+[![PyPI arpex](https://img.shields.io/pypi/v/arpex?label=pypi%3A%20arpex&color=0A0A0A)](https://pypi.org/project/arpex/)
+[![Hex.pm arpex](https://img.shields.io/hexpm/v/arpex?label=hex%3A%20arpex&color=0A0A0A)](https://hex.pm/packages/arpex)
+[![Crates.io arpex](https://img.shields.io/crates/v/arpex?label=crates.io%3A%20arpex&color=0A0A0A)](https://crates.io/crates/arpex)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
 ---
@@ -13,12 +13,17 @@
 ### Quick Start (3 Seconds, Zero Docker Required)
 
 ```bash
-# Scaffold a new autonomous company project
-npm create arpex@latest
+# TypeScript / Node.js
+npm create arpex@latest   # or: npm install @arpex.dev/sdk
 
-# Or install the SDK & CLI directly into an existing agent stack
-npm install @arpex.dev/sdk
-npx @arpex.dev/cli init
+# Python (LangGraph, CrewAI, AutoGen)
+pip install arpex
+
+# Elixir / BEAM (OTP Distributed Actors)
+# mix.exs -> {:arpex, "~> 0.0.1"}
+
+# Rust (High-Assurance Systems & Tokio)
+cargo add arpex
 ```
 
 ```typescript
@@ -96,3 +101,7 @@ if (plan.mandateVerified && plan.projectedMargin > 0.65) {
 | **Founder Cockpit** | [https://arpex.app](https://arpex.app) | Real-time GAAP balance sheet & 1-tap Passkey approval HUD |
 | **Research & Benchmarks** | [https://arpex.tech](https://arpex.tech) | Systems engineering, Jepsen proofs, and `MandateDB` internals |
 | **Flagship Monorepo** | [`arpex-dev/arpex`](https://github.com/arpex-dev/arpex) | Apache 2.0 SDKs, CLI, `create-arpex`, and Mandate Airlock |
+| **npm Registry (TypeScript)** | [`@arpex.dev/sdk`](https://www.npmjs.com/package/@arpex.dev/sdk) | Official TypeScript SDK & CLI (`npm i @arpex.dev/sdk`) |
+| **PyPI (Python)** | [`arpex`](https://pypi.org/project/arpex/) | Official Python SDK for AI Agents (`pip install arpex`) |
+| **Hex.pm (Elixir / BEAM)** | [`arpex`](https://hex.pm/packages/arpex) | BEAM Entity-Actor runtime package (`{:arpex, "~> 0.0.1"}`) |
+| **Crates.io (Rust)** | [`arpex`](https://crates.io/crates/arpex) | High-assurance safe Rust SDK (`cargo add arpex`) |
